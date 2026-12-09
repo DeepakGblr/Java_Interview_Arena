@@ -1,0 +1,2318 @@
+[
+ {
+  "code": "CORE_JAVA",
+  "letter": "A",
+  "name": "Core Java",
+  "description": "Language fundamentals through modern Java 25 features.",
+  "topics": [
+   {
+    "code": "CORE_JAVA.OOP",
+    "name": "OOP principles & SOLID basics",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.OOP.ENCAPSULATION",
+      "name": "Encapsulation"
+     },
+     {
+      "code": "CORE_JAVA.OOP.INHERITANCE_VS_COMPOSITION",
+      "name": "Inheritance vs composition"
+     },
+     {
+      "code": "CORE_JAVA.OOP.POLYMORPHISM_DYNAMIC_DISPATCH",
+      "name": "Polymorphism & dynamic dispatch"
+     },
+     {
+      "code": "CORE_JAVA.OOP.ABSTRACT_CLASSES_VS_INTERFACES",
+      "name": "Abstract classes vs interfaces"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.STRINGS",
+    "name": "String internals & string pool",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.STRINGS.IMMUTABILITY",
+      "name": "Immutability"
+     },
+     {
+      "code": "CORE_JAVA.STRINGS.STRING_POOL_INTERN",
+      "name": "String pool & intern()"
+     },
+     {
+      "code": "CORE_JAVA.STRINGS.STRINGBUILDER_VS_STRINGBUFFER",
+      "name": "StringBuilder vs StringBuffer"
+     },
+     {
+      "code": "CORE_JAVA.STRINGS.COMPACT_STRINGS",
+      "name": "Compact strings"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.COLLECTIONS",
+    "name": "Collections framework",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.COLLECTIONS.LIST_SET_MAP_HIERARCHY",
+      "name": "List / Set / Map hierarchy"
+     },
+     {
+      "code": "CORE_JAVA.COLLECTIONS.ARRAYLIST_VS_LINKEDLIST",
+      "name": "ArrayList vs LinkedList"
+     },
+     {
+      "code": "CORE_JAVA.COLLECTIONS.TREEMAP_COMPARABLE_COMPARATOR",
+      "name": "TreeMap & Comparable/Comparator"
+     },
+     {
+      "code": "CORE_JAVA.COLLECTIONS.FAIL_FAST_VS_FAIL_SAFE_ITERATORS",
+      "name": "Fail-fast vs fail-safe iterators"
+     },
+     {
+      "code": "CORE_JAVA.COLLECTIONS.SEQUENCED_COLLECTIONS",
+      "name": "Sequenced collections"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.HASHMAP",
+    "name": "HashMap internals, equals & hashCode",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.HASHMAP.BUCKETS_TREEIFICATION_RESIZE",
+      "name": "Buckets, treeification, resize"
+     },
+     {
+      "code": "CORE_JAVA.HASHMAP.EQUALS_HASHCODE_CONTRACT",
+      "name": "equals/hashCode contract"
+     },
+     {
+      "code": "CORE_JAVA.HASHMAP.MUTABLE_KEYS_PITFALLS",
+      "name": "Mutable keys pitfalls"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.GENERICS",
+    "name": "Generics & wildcards",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.GENERICS.TYPE_ERASURE",
+      "name": "Type erasure"
+     },
+     {
+      "code": "CORE_JAVA.GENERICS.PECS_EXTENDS_SUPER",
+      "name": "PECS (extends/super)"
+     },
+     {
+      "code": "CORE_JAVA.GENERICS.BOUNDED_TYPES",
+      "name": "Bounded types"
+     },
+     {
+      "code": "CORE_JAVA.GENERICS.GENERIC_METHODS",
+      "name": "Generic methods"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.EXCEPTIONS",
+    "name": "Exceptions & error handling",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.EXCEPTIONS.CHECKED_VS_UNCHECKED",
+      "name": "Checked vs unchecked"
+     },
+     {
+      "code": "CORE_JAVA.EXCEPTIONS.TRY_WITH_RESOURCES",
+      "name": "try-with-resources"
+     },
+     {
+      "code": "CORE_JAVA.EXCEPTIONS.EXCEPTION_CHAINING",
+      "name": "Exception chaining"
+     },
+     {
+      "code": "CORE_JAVA.EXCEPTIONS.FINALLY_EDGE_CASES",
+      "name": "finally edge cases"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.STREAMS",
+    "name": "Streams, lambdas & functional interfaces",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.STREAMS.INTERMEDIATE_VS_TERMINAL_OPS",
+      "name": "Intermediate vs terminal ops"
+     },
+     {
+      "code": "CORE_JAVA.STREAMS.COLLECTORS_GROUPINGBY",
+      "name": "Collectors & groupingBy"
+     },
+     {
+      "code": "CORE_JAVA.STREAMS.LAZINESS_SHORT_CIRCUITING",
+      "name": "Laziness & short-circuiting"
+     },
+     {
+      "code": "CORE_JAVA.STREAMS.PARALLEL_STREAMS_PITFALLS",
+      "name": "Parallel streams pitfalls"
+     },
+     {
+      "code": "CORE_JAVA.STREAMS.GATHERERS",
+      "name": "Gatherers"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.OPTIONAL",
+    "name": "Optional & null handling",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.OPTIONAL.OPTIONAL_API",
+      "name": "Optional API"
+     },
+     {
+      "code": "CORE_JAVA.OPTIONAL.WHEN_NOT_TO_USE_OPTIONAL",
+      "name": "When not to use Optional"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.MODERN_JAVA",
+    "name": "Modern Java 17–25 features",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.RECORDS",
+      "name": "Records"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.SEALED_CLASSES",
+      "name": "Sealed classes"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.PATTERN_MATCHING_FOR_SWITCH_INSTANCEOF",
+      "name": "Pattern matching for switch & instanceof"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.RECORD_PATTERNS",
+      "name": "Record patterns"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.TEXT_BLOCKS",
+      "name": "Text blocks"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.VAR",
+      "name": "var"
+     },
+     {
+      "code": "CORE_JAVA.MODERN_JAVA.PREVIEW_VS_FINAL_FEATURES",
+      "name": "Preview vs final features"
+     }
+    ]
+   },
+   {
+    "code": "CORE_JAVA.IMMUTABILITY",
+    "name": "Immutability & defensive copying",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "ADVANCED_JAVA",
+  "letter": "B",
+  "name": "Advanced Java & JVM",
+  "description": "JVM internals, memory, GC and concurrency.",
+  "topics": [
+   {
+    "code": "ADVANCED_JAVA.JVM_ARCH",
+    "name": "JVM architecture & class loading",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.JVM_ARCH.CLASS_LOADER_DELEGATION",
+      "name": "Class loader delegation"
+     },
+     {
+      "code": "ADVANCED_JAVA.JVM_ARCH.BYTECODE_JIT_TIERS",
+      "name": "Bytecode & JIT tiers"
+     },
+     {
+      "code": "ADVANCED_JAVA.JVM_ARCH.MEMORY_AREAS_HEAP_STACK_METASPACE",
+      "name": "Memory areas (heap, stack, metaspace)"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.GC",
+    "name": "Garbage collection",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.GC.G1",
+      "name": "G1"
+     },
+     {
+      "code": "ADVANCED_JAVA.GC.ZGC_GENERATIONAL_ZGC",
+      "name": "ZGC & generational ZGC"
+     },
+     {
+      "code": "ADVANCED_JAVA.GC.GC_LOGS_TUNING_FLAGS",
+      "name": "GC logs & tuning flags"
+     },
+     {
+      "code": "ADVANCED_JAVA.GC.COMPACT_OBJECT_HEADERS",
+      "name": "Compact object headers"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.JMM",
+    "name": "Java Memory Model & happens-before",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.JMM.VISIBILITY_VOLATILE",
+      "name": "Visibility & volatile"
+     },
+     {
+      "code": "ADVANCED_JAVA.JMM.REORDERING",
+      "name": "Reordering"
+     },
+     {
+      "code": "ADVANCED_JAVA.JMM.SAFE_PUBLICATION",
+      "name": "Safe publication"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.SYNC_LOCKS",
+    "name": "Synchronization & locks",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.SYNC_LOCKS.SYNCHRONIZED_MONITORS",
+      "name": "synchronized & monitors"
+     },
+     {
+      "code": "ADVANCED_JAVA.SYNC_LOCKS.REENTRANTLOCK_READWRITELOCK_STAMPEDLOCK",
+      "name": "ReentrantLock / ReadWriteLock / StampedLock"
+     },
+     {
+      "code": "ADVANCED_JAVA.SYNC_LOCKS.DEADLOCK_LIVELOCK_STARVATION",
+      "name": "Deadlock, livelock, starvation"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.EXECUTORS",
+    "name": "Executors & thread pools",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.EXECUTORS.THREADPOOLEXECUTOR_PARAMETERS",
+      "name": "ThreadPoolExecutor parameters"
+     },
+     {
+      "code": "ADVANCED_JAVA.EXECUTORS.REJECTION_POLICIES",
+      "name": "Rejection policies"
+     },
+     {
+      "code": "ADVANCED_JAVA.EXECUTORS.SIZING_POOLS",
+      "name": "Sizing pools"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.COMPLETABLE_FUTURE",
+    "name": "CompletableFuture & async composition",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.COMPLETABLE_FUTURE.THENCOMPOSE_VS_THENAPPLY",
+      "name": "thenCompose vs thenApply"
+     },
+     {
+      "code": "ADVANCED_JAVA.COMPLETABLE_FUTURE.EXCEPTION_HANDLING",
+      "name": "Exception handling"
+     },
+     {
+      "code": "ADVANCED_JAVA.COMPLETABLE_FUTURE.CUSTOM_EXECUTORS",
+      "name": "Custom executors"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.CONCURRENT_COLLECTIONS",
+    "name": "Concurrent collections",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.CONCURRENT_COLLECTIONS.CONCURRENTHASHMAP_INTERNALS",
+      "name": "ConcurrentHashMap internals"
+     },
+     {
+      "code": "ADVANCED_JAVA.CONCURRENT_COLLECTIONS.COPYONWRITEARRAYLIST",
+      "name": "CopyOnWriteArrayList"
+     },
+     {
+      "code": "ADVANCED_JAVA.CONCURRENT_COLLECTIONS.BLOCKINGQUEUE_VARIANTS",
+      "name": "BlockingQueue variants"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.VIRTUAL_THREADS",
+    "name": "Virtual threads",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.VIRTUAL_THREADS.CARRIER_THREADS_MOUNTING",
+      "name": "Carrier threads & mounting"
+     },
+     {
+      "code": "ADVANCED_JAVA.VIRTUAL_THREADS.PINNING_AND_HOW_TO_DETECT_IT",
+      "name": "Pinning and how to detect it"
+     },
+     {
+      "code": "ADVANCED_JAVA.VIRTUAL_THREADS.WHEN_NOT_TO_USE_VIRTUAL_THREADS",
+      "name": "When not to use virtual threads"
+     }
+    ]
+   },
+   {
+    "code": "ADVANCED_JAVA.STRUCTURED_CONCURRENCY",
+    "name": "Structured concurrency & scoped values",
+    "minLevel": "L5",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "ADVANCED_JAVA.PROFILING",
+    "name": "Profiling (JFR, async-profiler)",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "ADVANCED_JAVA.PROFILING.FLIGHT_RECORDER",
+      "name": "Flight recorder"
+     },
+     {
+      "code": "ADVANCED_JAVA.PROFILING.FLAME_GRAPHS",
+      "name": "Flame graphs"
+     },
+     {
+      "code": "ADVANCED_JAVA.PROFILING.ALLOCATION_PROFILING",
+      "name": "Allocation profiling"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "SPRING_FRAMEWORK",
+  "letter": "C",
+  "name": "Spring Framework 7",
+  "description": "Container, AOP, MVC and transaction internals.",
+  "topics": [
+   {
+    "code": "SPRING_FRAMEWORK.IOC_DI",
+    "name": "IoC & dependency injection",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_FRAMEWORK.IOC_DI.CONSTRUCTOR_VS_FIELD_INJECTION",
+      "name": "Constructor vs field injection"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.IOC_DI.QUALIFIER_PRIMARY",
+      "name": "@Qualifier / @Primary"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.IOC_DI.CIRCULAR_DEPENDENCIES",
+      "name": "Circular dependencies"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_FRAMEWORK.BEAN_LIFECYCLE",
+    "name": "Bean lifecycle & scopes",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_FRAMEWORK.BEAN_LIFECYCLE.BEANPOSTPROCESSOR",
+      "name": "BeanPostProcessor"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.BEAN_LIFECYCLE.POSTCONSTRUCT_PREDESTROY",
+      "name": "@PostConstruct / @PreDestroy"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.BEAN_LIFECYCLE.SINGLETON_VS_PROTOTYPE_VS_REQUEST",
+      "name": "Singleton vs prototype vs request"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_FRAMEWORK.APP_CONTEXT",
+    "name": "ApplicationContext & events",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_FRAMEWORK.AOP_PROXIES",
+    "name": "AOP & proxies (JDK vs CGLIB)",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_FRAMEWORK.AOP_PROXIES.POINTCUTS_ADVICE",
+      "name": "Pointcuts & advice"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.AOP_PROXIES.PROXY_LIMITATIONS",
+      "name": "Proxy limitations"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.AOP_PROXIES.SELF_INVOCATION",
+      "name": "Self-invocation"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_FRAMEWORK.MVC",
+    "name": "Spring MVC request flow",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_FRAMEWORK.MVC.DISPATCHERSERVLET",
+      "name": "DispatcherServlet"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.MVC.FILTERS_VS_INTERCEPTORS",
+      "name": "Filters vs interceptors"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.MVC.ARGUMENT_RESOLVERS",
+      "name": "Argument resolvers"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_FRAMEWORK.TRANSACTIONAL",
+    "name": "@Transactional pitfalls",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_FRAMEWORK.TRANSACTIONAL.PROPAGATION",
+      "name": "Propagation"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.TRANSACTIONAL.ROLLBACK_RULES",
+      "name": "Rollback rules"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.TRANSACTIONAL.SELF_INVOCATION",
+      "name": "Self-invocation"
+     },
+     {
+      "code": "SPRING_FRAMEWORK.TRANSACTIONAL.READONLY_ISOLATION",
+      "name": "readOnly & isolation"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_FRAMEWORK.NULL_SAFETY",
+    "name": "Null-safety with JSpecify",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "SPRING_BOOT",
+  "letter": "D",
+  "name": "Spring Boot 4",
+  "description": "Building, testing and shipping Boot 4 services.",
+  "topics": [
+   {
+    "code": "SPRING_BOOT.AUTOCONFIG",
+    "name": "Auto-configuration internals & starters",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.AUTOCONFIG.CONDITIONAL_ANNOTATIONS",
+      "name": "@Conditional annotations"
+     },
+     {
+      "code": "SPRING_BOOT.AUTOCONFIG.WRITING_A_STARTER",
+      "name": "Writing a starter"
+     },
+     {
+      "code": "SPRING_BOOT.AUTOCONFIG.MODULAR_STARTERS_IN_BOOT_4",
+      "name": "Modular starters in Boot 4"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.CONFIG_PROPS",
+    "name": "@ConfigurationProperties & profiles",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_BOOT.REST_DESIGN",
+    "name": "REST API design & API versioning",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.REST_DESIGN.RESOURCE_MODELLING",
+      "name": "Resource modelling"
+     },
+     {
+      "code": "SPRING_BOOT.REST_DESIGN.BUILT_IN_API_VERSIONING",
+      "name": "Built-in API versioning"
+     },
+     {
+      "code": "SPRING_BOOT.REST_DESIGN.PAGINATION_FILTERING",
+      "name": "Pagination & filtering"
+     },
+     {
+      "code": "SPRING_BOOT.REST_DESIGN.IDEMPOTENT_ENDPOINTS",
+      "name": "Idempotent endpoints"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.VALIDATION_ERRORS",
+    "name": "Validation & ProblemDetail error handling",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.VALIDATION_ERRORS.BEAN_VALIDATION",
+      "name": "Bean Validation"
+     },
+     {
+      "code": "SPRING_BOOT.VALIDATION_ERRORS.RESTCONTROLLERADVICE",
+      "name": "@RestControllerAdvice"
+     },
+     {
+      "code": "SPRING_BOOT.VALIDATION_ERRORS.RFC_9457_PROBLEMDETAIL",
+      "name": "RFC 9457 ProblemDetail"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.REST_CLIENT",
+    "name": "RestClient & HTTP interface clients",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.REST_CLIENT.RESTCLIENT",
+      "name": "RestClient"
+     },
+     {
+      "code": "SPRING_BOOT.REST_CLIENT.HTTPEXCHANGE_INTERFACES",
+      "name": "@HttpExchange interfaces"
+     },
+     {
+      "code": "SPRING_BOOT.REST_CLIENT.TIMEOUTS_RETRIES",
+      "name": "Timeouts & retries"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.ACTUATOR_OBS",
+    "name": "Actuator, logging & observability",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.ACTUATOR_OBS.HEALTH_GROUPS_PROBES",
+      "name": "Health groups & probes"
+     },
+     {
+      "code": "SPRING_BOOT.ACTUATOR_OBS.MICROMETER_METRICS",
+      "name": "Micrometer metrics"
+     },
+     {
+      "code": "SPRING_BOOT.ACTUATOR_OBS.STRUCTURED_LOGGING",
+      "name": "Structured logging"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.CACHING",
+    "name": "Caching abstraction",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_BOOT.TESTING",
+    "name": "Testing slices & Testcontainers",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.TESTING.WEBMVCTEST",
+      "name": "@WebMvcTest"
+     },
+     {
+      "code": "SPRING_BOOT.TESTING.DATAJPATEST",
+      "name": "@DataJpaTest"
+     },
+     {
+      "code": "SPRING_BOOT.TESTING.TESTCONTAINERS_SERVICECONNECTION",
+      "name": "Testcontainers & @ServiceConnection"
+     },
+     {
+      "code": "SPRING_BOOT.TESTING.JUNIT_5_MOCKITO",
+      "name": "JUnit 5 & Mockito"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.BOOT4_MIGRATION",
+    "name": "Boot 3 → 4 migration",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.BOOT4_MIGRATION.JAKARTA_EE_11",
+      "name": "Jakarta EE 11"
+     },
+     {
+      "code": "SPRING_BOOT.BOOT4_MIGRATION.JACKSON_3",
+      "name": "Jackson 3"
+     },
+     {
+      "code": "SPRING_BOOT.BOOT4_MIGRATION.REMOVED_DEPRECATED_APIS",
+      "name": "Removed/deprecated APIs"
+     },
+     {
+      "code": "SPRING_BOOT.BOOT4_MIGRATION.MIGRATION_STRATEGY",
+      "name": "Migration strategy"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_BOOT.PACKAGING",
+    "name": "Docker images, AOT & GraalVM native trade-offs",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_BOOT.PACKAGING.LAYERED_JARS_BUILDPACKS",
+      "name": "Layered jars & buildpacks"
+     },
+     {
+      "code": "SPRING_BOOT.PACKAGING.CDS_AOT_CACHE",
+      "name": "CDS / AOT cache"
+     },
+     {
+      "code": "SPRING_BOOT.PACKAGING.NATIVE_IMAGE_TRADE_OFFS",
+      "name": "Native image trade-offs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "SPRING_SECURITY",
+  "letter": "E",
+  "name": "Spring Security 7",
+  "description": "Authentication, authorization and API security.",
+  "topics": [
+   {
+    "code": "SPRING_SECURITY.FILTER_CHAIN",
+    "name": "Security filter chain",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_SECURITY.AUTHN_AUTHZ",
+    "name": "Authentication vs authorization",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_SECURITY.JWT",
+    "name": "JWT & refresh-token rotation",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_SECURITY.JWT.SIGNING_VALIDATION",
+      "name": "Signing & validation"
+     },
+     {
+      "code": "SPRING_SECURITY.JWT.REFRESH_ROTATION_REVOCATION",
+      "name": "Refresh rotation & revocation"
+     },
+     {
+      "code": "SPRING_SECURITY.JWT.WHERE_TO_STORE_TOKENS",
+      "name": "Where to store tokens"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_SECURITY.OAUTH2",
+    "name": "OAuth2 / OIDC & Authorization Server",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SPRING_SECURITY.OAUTH2.GRANT_TYPES",
+      "name": "Grant types"
+     },
+     {
+      "code": "SPRING_SECURITY.OAUTH2.RESOURCE_SERVER",
+      "name": "Resource server"
+     },
+     {
+      "code": "SPRING_SECURITY.OAUTH2.SPRING_AUTHORIZATION_SERVER",
+      "name": "Spring Authorization Server"
+     }
+    ]
+   },
+   {
+    "code": "SPRING_SECURITY.METHOD_SECURITY",
+    "name": "Method security",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_SECURITY.CORS_CSRF",
+    "name": "CORS & CSRF",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_SECURITY.PASSWORDS",
+    "name": "Password storage",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SPRING_SECURITY.OWASP_API",
+    "name": "OWASP API Security Top 10",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "SQL_DATABASES",
+  "letter": "F",
+  "name": "SQL & Databases",
+  "description": "Querying, indexing, transactions and scaling relational data.",
+  "topics": [
+   {
+    "code": "SQL_DATABASES.JOINS",
+    "name": "Joins & subqueries",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.WINDOW_CTE",
+    "name": "Window functions & CTEs",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.INDEXES",
+    "name": "Indexes (B-tree, composite, covering)",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SQL_DATABASES.INDEXES.COMPOSITE_INDEX_COLUMN_ORDER",
+      "name": "Composite index column order"
+     },
+     {
+      "code": "SQL_DATABASES.INDEXES.COVERING_INDEXES",
+      "name": "Covering indexes"
+     },
+     {
+      "code": "SQL_DATABASES.INDEXES.WHEN_INDEXES_ARE_NOT_USED",
+      "name": "When indexes are not used"
+     }
+    ]
+   },
+   {
+    "code": "SQL_DATABASES.EXPLAIN",
+    "name": "EXPLAIN ANALYZE & query tuning",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.TRANSACTIONS",
+    "name": "Transactions, isolation levels & anomalies",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SQL_DATABASES.TRANSACTIONS.DIRTY_NON_REPEATABLE_PHANTOM_READS",
+      "name": "Dirty / non-repeatable / phantom reads"
+     },
+     {
+      "code": "SQL_DATABASES.TRANSACTIONS.MVCC",
+      "name": "MVCC"
+     },
+     {
+      "code": "SQL_DATABASES.TRANSACTIONS.SERIALIZABLE_VS_REPEATABLE_READ",
+      "name": "Serializable vs repeatable read"
+     }
+    ]
+   },
+   {
+    "code": "SQL_DATABASES.LOCKING",
+    "name": "Locking & deadlocks",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.NORMALIZATION",
+    "name": "Normalization & schema design",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.PARTITION_SHARD",
+    "name": "Partitioning & sharding",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.PG_VS_MYSQL",
+    "name": "PostgreSQL vs MySQL",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SQL_DATABASES.CONNECTION_POOL",
+    "name": "Connection pooling (HikariCP)",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SQL_DATABASES.CONNECTION_POOL.POOL_SIZING",
+      "name": "Pool sizing"
+     },
+     {
+      "code": "SQL_DATABASES.CONNECTION_POOL.POOL_EXHAUSTION_DIAGNOSIS",
+      "name": "Pool exhaustion diagnosis"
+     },
+     {
+      "code": "SQL_DATABASES.CONNECTION_POOL.TIMEOUTS_LEAK_DETECTION",
+      "name": "Timeouts & leak detection"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "JPA_HIBERNATE",
+  "letter": "G",
+  "name": "JPA / Hibernate 7",
+  "description": "ORM mapping, performance and concurrency.",
+  "topics": [
+   {
+    "code": "JPA_HIBERNATE.ENTITY_LIFECYCLE",
+    "name": "Entity lifecycle & persistence context",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.CACHES",
+    "name": "First & second-level cache",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.FETCHING",
+    "name": "Lazy vs eager fetching",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.N_PLUS_ONE",
+    "name": "N+1 problem & fixes",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "JPA_HIBERNATE.N_PLUS_ONE.FETCH_JOINS",
+      "name": "Fetch joins"
+     },
+     {
+      "code": "JPA_HIBERNATE.N_PLUS_ONE.ENTITY_GRAPHS",
+      "name": "Entity graphs"
+     },
+     {
+      "code": "JPA_HIBERNATE.N_PLUS_ONE.BATCH_FETCHING",
+      "name": "Batch fetching"
+     }
+    ]
+   },
+   {
+    "code": "JPA_HIBERNATE.CASCADING",
+    "name": "Cascading & orphan removal",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.JPA_LOCKING",
+    "name": "Optimistic & pessimistic locking",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.BATCHING",
+    "name": "Batch inserts & bulk operations",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "JPA_HIBERNATE.PROJECTIONS",
+    "name": "Projections & DTO queries",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "MICROSERVICES",
+  "letter": "H",
+  "name": "Microservices",
+  "description": "Boundaries, communication and resilience.",
+  "topics": [
+   {
+    "code": "MICROSERVICES.BOUNDARIES_DDD",
+    "name": "Service boundaries & DDD",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "MICROSERVICES.GATEWAY_DISCOVERY",
+    "name": "API gateway & service discovery",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "MICROSERVICES.COMMUNICATION",
+    "name": "REST vs gRPC vs messaging",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "MICROSERVICES.RESILIENCE",
+    "name": "Resilience4j: timeouts, retries, circuit breakers, bulkheads",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "MICROSERVICES.RESILIENCE.TIMEOUTS_FIRST",
+      "name": "Timeouts first"
+     },
+     {
+      "code": "MICROSERVICES.RESILIENCE.RETRY_WITH_BACKOFF_JITTER",
+      "name": "Retry with backoff & jitter"
+     },
+     {
+      "code": "MICROSERVICES.RESILIENCE.CIRCUIT_BREAKER_STATES",
+      "name": "Circuit breaker states"
+     },
+     {
+      "code": "MICROSERVICES.RESILIENCE.BULKHEADS",
+      "name": "Bulkheads"
+     }
+    ]
+   },
+   {
+    "code": "MICROSERVICES.IDEMPOTENCY",
+    "name": "Idempotency keys",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "MICROSERVICES.SAGA_OUTBOX",
+    "name": "Saga & transactional outbox",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "MICROSERVICES.SAGA_OUTBOX.CHOREOGRAPHY_VS_ORCHESTRATION",
+      "name": "Choreography vs orchestration"
+     },
+     {
+      "code": "MICROSERVICES.SAGA_OUTBOX.OUTBOX_CDC",
+      "name": "Outbox + CDC"
+     },
+     {
+      "code": "MICROSERVICES.SAGA_OUTBOX.COMPENSATIONS",
+      "name": "Compensations"
+     }
+    ]
+   },
+   {
+    "code": "MICROSERVICES.TRACING",
+    "name": "Distributed tracing",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "MICROSERVICES.MODULITH",
+    "name": "Modular monolith with Spring Modulith",
+    "minLevel": "L5",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "KAFKA_MESSAGING",
+  "letter": "I",
+  "name": "Kafka & Messaging",
+  "description": "Event streaming semantics and operations.",
+  "topics": [
+   {
+    "code": "KAFKA_MESSAGING.KAFKA_BASICS",
+    "name": "Brokers, topics, partitions",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "KAFKA_MESSAGING.CONSUMER_GROUPS",
+    "name": "Consumer groups, offsets & commit strategies",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "KAFKA_MESSAGING.CONSUMER_GROUPS.REBALANCING",
+      "name": "Rebalancing"
+     },
+     {
+      "code": "KAFKA_MESSAGING.CONSUMER_GROUPS.AUTO_VS_MANUAL_COMMIT",
+      "name": "Auto vs manual commit"
+     },
+     {
+      "code": "KAFKA_MESSAGING.CONSUMER_GROUPS.CONSUMER_LAG",
+      "name": "Consumer lag"
+     }
+    ]
+   },
+   {
+    "code": "KAFKA_MESSAGING.REPLICATION",
+    "name": "Replication, ISR & acks",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "KAFKA_MESSAGING.DELIVERY_SEMANTICS",
+    "name": "Delivery semantics, idempotent producer & transactions",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "KAFKA_MESSAGING.DELIVERY_SEMANTICS.AT_LEAST_ONCE_VS_EXACTLY_ONCE",
+      "name": "At-least-once vs exactly-once"
+     },
+     {
+      "code": "KAFKA_MESSAGING.DELIVERY_SEMANTICS.IDEMPOTENT_PRODUCER",
+      "name": "Idempotent producer"
+     },
+     {
+      "code": "KAFKA_MESSAGING.DELIVERY_SEMANTICS.KAFKA_TRANSACTIONS",
+      "name": "Kafka transactions"
+     }
+    ]
+   },
+   {
+    "code": "KAFKA_MESSAGING.RETRY_DLQ",
+    "name": "Retry topics & DLQ",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "KAFKA_MESSAGING.ORDERING",
+    "name": "Ordering guarantees",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "KAFKA_MESSAGING.SCHEMA_EVOLUTION",
+    "name": "Schema evolution (Avro/Protobuf + registry)",
+    "minLevel": "L6",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "SYSTEM_DESIGN",
+  "letter": "J",
+  "name": "System Design",
+  "description": "LLD machine coding and HLD of distributed systems.",
+  "topics": [
+   {
+    "code": "SYSTEM_DESIGN.SOLID_PATTERNS",
+    "name": "SOLID & design patterns",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "SYSTEM_DESIGN.SOLID_PATTERNS.CREATIONAL",
+      "name": "Creational"
+     },
+     {
+      "code": "SYSTEM_DESIGN.SOLID_PATTERNS.STRUCTURAL",
+      "name": "Structural"
+     },
+     {
+      "code": "SYSTEM_DESIGN.SOLID_PATTERNS.BEHAVIOURAL",
+      "name": "Behavioural"
+     }
+    ]
+   },
+   {
+    "code": "SYSTEM_DESIGN.LLD",
+    "name": "LLD machine coding",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SYSTEM_DESIGN.LLD.PARKING_LOT",
+      "name": "Parking lot"
+     },
+     {
+      "code": "SYSTEM_DESIGN.LLD.RATE_LIMITER",
+      "name": "Rate limiter"
+     },
+     {
+      "code": "SYSTEM_DESIGN.LLD.SPLITWISE",
+      "name": "Splitwise"
+     },
+     {
+      "code": "SYSTEM_DESIGN.LLD.ELEVATOR",
+      "name": "Elevator"
+     },
+     {
+      "code": "SYSTEM_DESIGN.LLD.LRU_CACHE",
+      "name": "LRU cache"
+     },
+     {
+      "code": "SYSTEM_DESIGN.LLD.BOOKMYSHOW",
+      "name": "BookMyShow"
+     }
+    ]
+   },
+   {
+    "code": "SYSTEM_DESIGN.HLD_CLASSICS",
+    "name": "HLD of common systems",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "SYSTEM_DESIGN.HLD_CLASSICS.URL_SHORTENER",
+      "name": "URL shortener"
+     },
+     {
+      "code": "SYSTEM_DESIGN.HLD_CLASSICS.PAYMENT_SYSTEM",
+      "name": "Payment system"
+     },
+     {
+      "code": "SYSTEM_DESIGN.HLD_CLASSICS.NOTIFICATION_SERVICE",
+      "name": "Notification service"
+     },
+     {
+      "code": "SYSTEM_DESIGN.HLD_CLASSICS.CHAT",
+      "name": "Chat"
+     },
+     {
+      "code": "SYSTEM_DESIGN.HLD_CLASSICS.NEWS_FEED",
+      "name": "News feed"
+     }
+    ]
+   },
+   {
+    "code": "SYSTEM_DESIGN.CAP_CONSISTENCY",
+    "name": "CAP, PACELC & consistency models",
+    "minLevel": "L6",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.CACHING_STRATEGIES",
+    "name": "Caching strategies",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.RATE_LIMITING_LB",
+    "name": "Rate limiting & load balancing",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.DISTRIBUTED_LOCKS",
+    "name": "Distributed locks",
+    "minLevel": "L6",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.EVENT_SOURCING_CQRS",
+    "name": "Event sourcing & CQRS",
+    "minLevel": "L6",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.CAPACITY",
+    "name": "Capacity estimation",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "SYSTEM_DESIGN.DESIGN_REVIEWS",
+    "name": "Design reviews & system ownership",
+    "minLevel": "L7",
+    "core": true,
+    "tracks": [
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "CLOUD_DEVOPS",
+  "letter": "K",
+  "name": "Cloud, DevOps & Production",
+  "description": "Shipping, running and debugging services in production.",
+  "topics": [
+   {
+    "code": "CLOUD_DEVOPS.GIT_MAVEN",
+    "name": "Git workflows & Maven",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.DOCKER",
+    "name": "Docker",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.KUBERNETES",
+    "name": "Kubernetes basics",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "CLOUD_DEVOPS.KUBERNETES.PODS_DEPLOYMENTS",
+      "name": "Pods & deployments"
+     },
+     {
+      "code": "CLOUD_DEVOPS.KUBERNETES.PROBES",
+      "name": "Probes"
+     },
+     {
+      "code": "CLOUD_DEVOPS.KUBERNETES.HPA",
+      "name": "HPA"
+     },
+     {
+      "code": "CLOUD_DEVOPS.KUBERNETES.CONFIGMAPS_SECRETS",
+      "name": "ConfigMaps & secrets"
+     }
+    ]
+   },
+   {
+    "code": "CLOUD_DEVOPS.CICD",
+    "name": "CI/CD",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.LINUX",
+    "name": "Linux basics",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.AWS",
+    "name": "AWS core services",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": [
+     {
+      "code": "CLOUD_DEVOPS.AWS.EC2_ECS_EKS",
+      "name": "EC2 / ECS / EKS"
+     },
+     {
+      "code": "CLOUD_DEVOPS.AWS.RDS",
+      "name": "RDS"
+     },
+     {
+      "code": "CLOUD_DEVOPS.AWS.S3",
+      "name": "S3"
+     },
+     {
+      "code": "CLOUD_DEVOPS.AWS.SQS_SNS",
+      "name": "SQS / SNS"
+     }
+    ]
+   },
+   {
+    "code": "CLOUD_DEVOPS.OBSERVABILITY",
+    "name": "Observability: logs, metrics, traces (OpenTelemetry)",
+    "minLevel": "L5",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.DUMPS",
+    "name": "Thread & heap dump analysis",
+    "minLevel": "L4",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.INCIDENTS",
+    "name": "Incident response",
+    "minLevel": "L6",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.MIGRATION_STRATEGY",
+    "name": "Migration strategy (Boot 3→4, monolith→modular)",
+    "minLevel": "L7",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "CLOUD_DEVOPS.COST_RELIABILITY",
+    "name": "Cost & reliability trade-offs",
+    "minLevel": "L7",
+    "core": true,
+    "tracks": [
+     "SENIOR"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "DSA",
+  "letter": "L",
+  "name": "Data Structures & Algorithms",
+  "description": "Problem-solving patterns; every problem is tagged with pattern and difficulty.",
+  "topics": [
+   {
+    "code": "DSA.ARRAYS_STRINGS",
+    "name": "Arrays & strings",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.HASHING",
+    "name": "Hashing",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.TWO_POINTERS",
+    "name": "Two pointers",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.SLIDING_WINDOW",
+    "name": "Sliding window",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.STACKS_QUEUES",
+    "name": "Stacks & queues",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.LINKED_LISTS",
+    "name": "Linked lists",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.TREES_BST",
+    "name": "Trees & BST",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.HEAPS",
+    "name": "Heaps",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.GRAPHS",
+    "name": "Graphs (BFS/DFS, topo sort, Dijkstra)",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": [
+     {
+      "code": "DSA.GRAPHS.BFS_DFS",
+      "name": "BFS / DFS"
+     },
+     {
+      "code": "DSA.GRAPHS.TOPOLOGICAL_SORT",
+      "name": "Topological sort"
+     },
+     {
+      "code": "DSA.GRAPHS.DIJKSTRA",
+      "name": "Dijkstra"
+     }
+    ]
+   },
+   {
+    "code": "DSA.BACKTRACKING",
+    "name": "Recursion & backtracking",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.BINARY_SEARCH",
+    "name": "Binary search & search on answer",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "PRODUCT",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.DP",
+    "name": "Dynamic programming",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.GREEDY",
+    "name": "Greedy",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "DSA.INTERVALS",
+    "name": "Intervals",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "PRODUCT"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "AI_BACKEND",
+  "letter": "M",
+  "name": "AI-Era Backend Skills",
+  "description": "Integrating and reviewing LLM features in Spring applications.",
+  "topics": [
+   {
+    "code": "AI_BACKEND.SPRING_AI",
+    "name": "Spring AI basics (ChatClient, structured output)",
+    "minLevel": "L3",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "AI_BACKEND.RAG",
+    "name": "RAG with pgvector",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "AI_BACKEND.TOOL_CALLING_MCP",
+    "name": "Tool calling & MCP concepts",
+    "minLevel": "L4",
+    "core": false,
+    "tracks": [
+     "PRODUCT",
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "AI_BACKEND.LLM_SECURITY",
+    "name": "Securing & evaluating LLM features",
+    "minLevel": "L5",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "SENIOR"
+    ],
+    "subtopics": [
+     {
+      "code": "AI_BACKEND.LLM_SECURITY.PROMPT_INJECTION",
+      "name": "Prompt injection"
+     },
+     {
+      "code": "AI_BACKEND.LLM_SECURITY.COST_LATENCY_CONTROL",
+      "name": "Cost & latency control"
+     },
+     {
+      "code": "AI_BACKEND.LLM_SECURITY.EVALUATION_SETS",
+      "name": "Evaluation sets"
+     }
+    ]
+   },
+   {
+    "code": "AI_BACKEND.REVIEW_AI_CODE",
+    "name": "Reviewing AI-generated code",
+    "minLevel": "L2",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   }
+  ]
+ },
+ {
+  "code": "BEHAVIOURAL",
+  "letter": "N",
+  "name": "Behavioural & Career",
+  "description": "Storytelling, ownership and offer negotiation.",
+  "topics": [
+   {
+    "code": "BEHAVIOURAL.STAR",
+    "name": "STAR stories",
+    "minLevel": "L1",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "BEHAVIOURAL.PROJECT_DEEP_DIVE",
+    "name": "Project deep-dive",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "BEHAVIOURAL.CONFLICT",
+    "name": "Conflict & disagreement",
+    "minLevel": "L2",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "BEHAVIOURAL.OWNERSHIP_FAILURE",
+    "name": "Ownership & failure",
+    "minLevel": "L3",
+    "core": true,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "BEHAVIOURAL.LEADERSHIP",
+    "name": "Leadership & mentoring",
+    "minLevel": "L6",
+    "core": true,
+    "tracks": [
+     "SENIOR"
+    ],
+    "subtopics": []
+   },
+   {
+    "code": "BEHAVIOURAL.NEGOTIATION",
+    "name": "Salary, notice period & offer negotiation",
+    "minLevel": "L1",
+    "core": false,
+    "tracks": [
+     "FINTECH",
+     "PRODUCT",
+     "SENIOR",
+     "SERVICE"
+    ],
+    "subtopics": []
+   }
+  ]
+ }
+]

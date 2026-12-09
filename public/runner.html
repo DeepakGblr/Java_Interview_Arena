@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Java runtime</title>
+  <!-- CheerpJ 5: WebAssembly JVM (Java 21). Free for personal / open-source use; commercial use needs a CheerpJ licence. -->
+  <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+</head>
+<body>
+  <pre id="console"></pre>
+  <script>
+    (async () => {
+      const origin = location.origin
+      const post = (m) => parent.postMessage(m, origin)
+      const consoleEl = document.getElementById('console')
+      const take = () => { const t = consoleEl.textContent || ''; consoleEl.textContent = ''; return t }
+      const enc = new TextEncoder()
+      let n = 0
+
+      try {
+        if (typeof cheerpjInit !== 'function') throw new Error('CheerpJ loader did not load (offline or blocked).')
+        await cheerpjInit({ version: 21, status: 'none' })
+      } catch (e) {
+        post({ type: 'unavailable', reason: 'Could not start the Java runtime: ' + String(e).slice(0, 300) })
+        return
+      }
+
+      async function run(files, mainClass) {
+        n += 1
+        const dir = '/files/r' + n + '/'
+        const paths = files.map((f) => {
+          const p = '/str/r' + n + '/' + f.path
+          cheerpjAddStringFile(p, enc.encode(f.content))
+          return p
+        })
+        take()
+        const t0 = performance.now()
+        const c = await cheerpjRunMain('com.sun.tools.javac.Main', dir, ...paths, '-d', dir, '-encoding', 'UTF-8', '-proc:none', '-Xlint:none')
+        const compileOutput = take()
+        if (c !== 0) return { status: 'COMPILE_ERROR', compileOutput, stdout: '', exitCode: c, durationMs: performance.now() - t0 }
+        if (!mainClass) return { status: 'OK', compileOutput, stdout: '', exitCode: 0, durationMs: performance.now() - t0 }
+        const t1 = performance.now()
+        const code = await cheerpjRunMain(mainClass, dir)
+        const stdout = take()
+        return { status: code === 0 ? 'OK' : 'RUNTIME_ERROR', compileOutput, stdout, exitCode: code, durationMs: performance.now() - t1 }
+      }
+
+      // Probe: prove that javac exists in this runtime before reporting ready.
+      try {
+        const r = await run([{ path: 'Probe.java', content: 'public class Probe { public static void main(String[] a) { System.out.println("probe-ok"); } }' }], 'Probe')
+        if (r.status !== 'OK' || !r.stdout.includes('probe-ok')) throw new Error(r.compileOutput || r.stdout || r.status)
+      } catch (e) {
+        post({ type: 'unavailable', reason: 'The Java compiler could not run in this browser: ' + String(e).slice(0, 300) })
+        return
+      }
+
+      window.addEventListener('message', async (e) => {
+        if (e.origin !== origin || e.source !== parent || !e.data || e.data.type !== 'run') return
+        const { id, files, mainClass } = e.data
+        let result
+        try {
+          result = await run(files, mainClass)
+        } catch (err) {
+          result = { status: 'RUNTIME_ERROR', compileOutput: '', stdout: take(), exitCode: null, durationMs: 0, detail: String(err).slice(0, 300) }
+        }
+        post({ type: 'result', id, result })
+      })
+      post({ type: 'ready' })
+    })()
+  </script>
+</body>
+</html>

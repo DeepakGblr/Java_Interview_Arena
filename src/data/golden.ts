@@ -1,0 +1,58 @@
+/**
+ * Golden set for evaluator drift checks (§6.4). Each item pairs a curated question with a candidate answer
+ * and a reference score assigned by the author against the calibration rules. These scores are NOT yet
+ * validated by independent human raters — have 2–3 senior engineers re-score them before relying on them.
+ * Run with a real key: OPENROUTER_API_KEY=… OPENROUTER_MODEL=… npm run eval:golden
+ */
+export interface GoldenItem { id: string; questionId: string; level: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7'; answer: string; expected: number; note: string }
+
+export const GOLDEN: GoldenItem[] = [
+  { id: 'g01', questionId: 'seed-a17', level: 'L2', expected: 9, note: 'complete, internals + alternatives',
+    answer: 'HashMap is an array of buckets sized to a power of two. The index is (n-1) & hash, where the hash spreads the high bits of hashCode(). put finds the bucket; if it is empty it stores a node, otherwise it walks the bin comparing hash and then equals, replacing or appending. Since Java 8 a bin with more than 8 nodes (when the table has at least 64 slots) becomes a red-black tree, so the worst case is O(log n). When size exceeds capacity × 0.75 the table doubles and entries are split into lo/hi lists without recomputing hashCode. get uses the same index and equals. Keys must keep equals/hashCode consistent and should be immutable. It is not thread-safe — use ConcurrentHashMap. TreeMap gives sorted keys and range queries in O(log n); LinkedHashMap keeps insertion or access order, which is handy for LRU caches.' },
+  { id: 'g02', questionId: 'seed-a17', level: 'L2', expected: 5, note: 'correct but superficial',
+    answer: 'HashMap stores key-value pairs using hashing. It uses hashCode to find a bucket and equals to compare keys. When there are collisions it uses a linked list. It resizes when it gets full.' },
+  { id: 'g03', questionId: 'seed-a17', level: 'L2', expected: 2, note: 'core claim wrong',
+    answer: 'HashMap keeps keys sorted using a binary search tree, so lookups are always O(log n), and it is synchronized so it is safe to use across threads.' },
+  { id: 'g04', questionId: 'seed-a17', level: 'L2', expected: 0, note: 'no knowledge',
+    answer: "I don't know." },
+  { id: 'g05', questionId: 'seed-c11', level: 'L3', expected: 8, note: 'strong pitfalls list',
+    answer: '1) Self-invocation: calling a @Transactional method via this skips the proxy, so there is no transaction — move it to another bean. 2) Only public methods called through the proxy are intercepted; private and final methods are not. 3) Checked exceptions commit by default; use rollbackFor. 4) If an inner REQUIRED method throws and you catch it, the shared transaction is marked rollback-only and you get UnexpectedRollbackException at commit. 5) Long transactions that make HTTP calls hold DB connections and exhaust Hikari — keep transactions short and use the outbox for events. 6) readOnly is only a hint. 7) Lazy loading outside the transaction throws LazyInitializationException, so disable open-in-view and fetch what you need.' },
+  { id: 'g06', questionId: 'seed-c11', level: 'L3', expected: 4, note: 'buzzwords, one point',
+    answer: '@Transactional makes methods atomic. You should always use it on services. Sometimes it does not work because of proxies. Use propagation correctly.' },
+  { id: 'g07', questionId: 'seed-b13', level: 'L4', expected: 8, note: 'pinning + JDK 24 + limits',
+    answer: 'Virtual threads are scheduled by the JVM on a few carrier threads; blocking I/O unmounts them, so thousands of requests can wait cheaply. Pinning means the virtual thread cannot unmount and blocks its carrier — historically inside synchronized blocks (mostly fixed in JDK 24 by JEP 491) and still for native frames. I detect it with the JFR event jdk.VirtualThreadPinned. They do not help CPU-bound work, and they do not fix downstream limits: with a Hikari pool of 10, requests just queue for connections, so I size the pool and add a semaphore. Avoid ThreadLocal-heavy designs and never pool virtual threads.' },
+  { id: 'g08', questionId: 'seed-b13', level: 'L4', expected: 3, note: 'wrong: claims faster CPU',
+    answer: 'Virtual threads make code run faster because they use more CPU cores, so enabling them speeds up any workload. Pinning is when a thread is pinned to a core for performance.' },
+  { id: 'g09', questionId: 'seed-f11', level: 'L3', expected: 8, note: 'composite + covering + verify',
+    answer: 'Create a composite index (customer_id, status, created_at DESC): equality columns first, then the sort column, so Postgres can read the 20 rows in order and stop. Add INCLUDE (total) for an index-only scan. If most queries filter PAID, a partial index WHERE status = \'PAID\' is smaller. Verify with EXPLAIN (ANALYZE, BUFFERS) that there is no Sort node, and create it CONCURRENTLY in production while watching write overhead.' },
+  { id: 'g10', questionId: 'seed-f11', level: 'L3', expected: 4, note: 'vague index advice',
+    answer: 'Add indexes on all the columns in the where clause, like separate indexes on customer_id and status and created_at. That should make it faster.' },
+  { id: 'g11', questionId: 'seed-h11', level: 'L5', expected: 8, note: 'saga + outbox + idempotency',
+    answer: 'Use an orchestrated saga: Order is created PENDING, then the orchestrator reserves inventory, charges payment and confirms. If payment fails it releases the inventory; if a later step fails it refunds. Each service commits its local change plus an outbox row in the same transaction, and Debezium publishes the outbox to Kafka, giving at-least-once delivery, so consumers are idempotent using a processed-message table with a unique key. Add timeouts for stuck steps, reservations with a TTL, and visible order states. Avoid 2PC because it blocks and brokers do not support it well.' },
+  { id: 'g12', questionId: 'seed-h11', level: 'L5', expected: 3, note: 'proposes 2PC naively',
+    answer: 'Use a distributed transaction with XA across all three databases so everything commits together. That is the simplest way to keep consistency.' },
+  { id: 'g13', questionId: 'seed-i11', level: 'L5', expected: 8, note: 'EOS scope correct',
+    answer: 'At-most-once: commit before processing, so a crash loses data. At-least-once: process then commit, so a crash creates duplicates. Exactly-once in Kafka means an idempotent producer plus transactions and read_committed consumers, which covers consume-transform-produce inside Kafka — not external databases or emails. For a database I make the consumer idempotent: store the message id or offset in the same DB transaction as the business write with a unique constraint, and commit offsets after the DB commit.' },
+  { id: 'g14', questionId: 'seed-i11', level: 'L5', expected: 4, note: 'misunderstands EOS',
+    answer: 'Kafka guarantees exactly once delivery to any system if you set enable.idempotence=true, so you do not need to worry about duplicates in the database.' },
+  { id: 'g15', questionId: 'seed-e11', level: 'L3', expected: 8, note: 'good token design',
+    answer: 'Access JWTs are short-lived (10–15 minutes) with sub, roles, iss, aud, exp and jti, signed with RS256 and the public key published via JWKS. The refresh token is an opaque random 256-bit value stored hashed in the DB with a family id, sent as an HttpOnly, Secure, SameSite=Strict cookie on the refresh path. Each refresh rotates the token; reuse of an old one revokes the whole family. Logout revokes the family and clears the cookie. The SPA keeps the access token in memory and refreshes on 401. Rate-limit login and refresh, and rotate keys using kid.' },
+  { id: 'g16', questionId: 'seed-e11', level: 'L3', expected: 3, note: 'insecure design',
+    answer: 'Generate a JWT that lasts 30 days and store it in localStorage. To log out just delete it from localStorage. Put the user password hash in the token so the server can verify quickly.' },
+  { id: 'g17', questionId: 'seed-n01', level: 'L1', expected: 8, note: 'strong STAR with numbers',
+    answer: 'Situation: our checkout returned intermittent 500s for about 2% of payments. Task: I owned the investigation as on-call. Action: I correlated traces and found two concurrent requests updating the same cart, wrote a failing test reproducing the race, fixed it with optimistic locking and a retry, and added an alert on optimistic-lock exceptions. Result: errors dropped to zero, recovering about 300 orders a day, and I added the race scenario to our test suite.' },
+  { id: 'g18', questionId: 'seed-n01', level: 'L1', expected: 3, note: 'no structure/ownership',
+    answer: 'We had a bug once and the team fixed it after some time. It was hard because it happened randomly.' },
+  { id: 'g19', questionId: 'seed-k12', level: 'L6', expected: 8, note: 'mitigate-first incident handling',
+    answer: 'Acknowledge the page, declare the incident and severity, and assign incident commander, comms and ops roles in a channel. First mitigate: check recent deploys and flags, roll back or flip the flag, shed load or fail over — restore service before root-causing. Then investigate with RED dashboards, traces and logs by correlation id, testing one hypothesis at a time. Post status updates on a cadence. After resolution, run a blameless postmortem with timeline, impact, root and contributing causes, and owned action items for detection and prevention.' },
+  { id: 'g20', questionId: 'seed-k12', level: 'L6', expected: 4, note: 'debugs before mitigating, no comms',
+    answer: 'I would look at the logs to find the bug, fix it in code, and deploy the fix. Then tell the team what happened.' },
+  { id: 'g21', questionId: 'seed-m12', level: 'L5', expected: 8, note: 'covers injection + agency',
+    answer: 'Main risks: direct and indirect prompt injection (from retrieved docs or emails), excessive agency through over-privileged tools, data leakage, unsafe output handling, and cost abuse. Mitigations: treat retrieved content as delimited data and never rely on the prompt as a boundary; give tools least privilege and authorize server-side with the end user\'s identity; require human confirmation for financial or destructive actions; add rate and step limits; filter retrieval by ACL and redact PII; validate outputs against schemas and escape before rendering; set quotas and timeouts; and keep an eval set with red-team cases.' },
+  { id: 'g22', questionId: 'seed-m12', level: 'L5', expected: 3, note: 'relies on prompt only',
+    answer: 'Write a strong system prompt telling the model not to do bad things and to ignore malicious instructions. That is enough to secure it.' },
+  { id: 'g23', questionId: 'seed-j07', level: 'L4', expected: 8, note: 'layers + invalidation + stampede',
+    answer: 'Use a CDN for public product pages with short TTLs and purge on update, a Redis cluster with cache-aside keyed by product id and version, and a small local Caffeine cache for the hottest keys. On update, write the DB, publish ProductUpdated, and have consumers delete the Redis key and purge the CDN, with a TTL as a safety net. Prevent stampedes with single-flight request coalescing and jittered TTLs. Cache price and stock separately with shorter TTLs or read through at checkout. Monitor hit ratio and evictions.' },
+  { id: 'g24', questionId: 'seed-j07', level: 'L4', expected: 4, note: 'ignores invalidation',
+    answer: 'Put Redis in front of the database and cache everything forever, since products rarely change. That will handle 50k requests per second.' },
+]
